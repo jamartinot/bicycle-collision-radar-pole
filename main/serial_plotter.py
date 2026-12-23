@@ -39,10 +39,10 @@ class FastPlotter:
         while True:
             if self.ser.in_waiting:
                 try:
-                    # Read the line (now just a number like "123\n")
+                    # Read the line
                     line = self.ser.readline().decode('utf-8').strip()
-                    if line.isdigit(): # Super fast check
-                        self.data.append(int(line))
+                    if line.startswith('Distance:'): # "Distance: 39 cm"
+                        self.data.append(int(line.split()[1]))
                 except:
                     continue
 

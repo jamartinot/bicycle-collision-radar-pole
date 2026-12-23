@@ -1,0 +1,30 @@
+Copyright (c) 2026 Eduard Rednic, Jair Marttila, Ruwan Fernando and Aziz Ullah
+(the CAI team). All rights reserved.
+
+This repository is public so that people can view it. It is not open source.
+
+Without prior written permission from the copyright holders, you may not copy,
+modify, publish, distribute, sell or otherwise use any part of it, including the
+source code, hardware design, wiring diagram, 3D models, simulators, landing
+page, text, photos, videos, the CAI name and the CAI logo.
+
+You may:
+  - view the repository, and fork it on GitHub, as GitHub's Terms of Service allow
+  - run the simulators on your own computer to try them out
+  - use it in any other way that the law allows without permission
+
+Each author keeps the copyright to their own contributions.
+
+The camera/ folder is the exception: it is licensed under the GNU Affero General
+Public License v3.0, because it builds on Ultralytics YOLO. See camera/LICENSE.
+
+Third-party software is not covered by this notice and keeps its own licence.
+This includes Ultralytics YOLO (AGPL-3.0), ESP-IDF and its example files, and the
+Python packages listed in the requirements files. The crossing video in
+pictures/yolo_test.gif belongs to its original owner.
+
+The software and designs are provided "as is", without warranty of any kind. They
+are a student demonstration and must not be used for real road safety. The
+authors are not liable for any damage resulting from their use.
+
+To ask for permission: https://www.linkedin.com/in/eduardrednic/

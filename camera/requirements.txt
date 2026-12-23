@@ -1,0 +1,4 @@
+lap
+numpy
+opencv-python
+ultralytics

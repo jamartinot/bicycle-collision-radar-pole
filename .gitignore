@@ -122,3 +122,11 @@ sdkconfig.defaults.esp32s2
 sdkconfig
 sdkconfig.old
 *.old
+
+# Downloaded YOLO weights
+*.pt
+
+# Simulator training output
+simulator/models/
+simulator/logs/
+__pycache__/
